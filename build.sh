@@ -10,7 +10,7 @@ set -eu
   # - SIMD see https://emscripten.org/docs/porting/simd.html
   # - Compiler settings see https://emscripten.org/docs/tools_reference/settings_reference.html
   # - Clang CLI flags see https://clang.llvm.org/docs/ClangCommandLineReference.html#webassembly
-  emcc -std=c89 -Wall -Wextra -Werror \
+  emcc -std=c89 -Wall -Wextra -Werror -Wno-error=experimental \
     -O3 -flto -msimd128 -mavx2 \
     --no-entry \
     -sSTRICT \
