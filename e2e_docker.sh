@@ -9,7 +9,7 @@ mkdir -p .run-playwright
 cat <<EOF >.run-playwright/run.sh
 #!/usr/bin/env bash
 set -euo pipefail
-npm install -g --force corepack@0.36.0
+npm install -g --force corepack@0.37.0
 pnpm config set store-dir ${STORE_PATH}
 pnpm install --frozen-lockfile
 pnpm test:e2e
