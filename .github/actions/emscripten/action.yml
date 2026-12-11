@@ -15,3 +15,7 @@ runs:
       uses: docker://emscripten/emsdk:7.0.5@sha256:b65cf3fb6a6737d45401458342164e1e5a1f20b5917bc4dc6c445bae6a0f10c1
       with:
         args: ./build.sh
+
+    - name: Fix cache permissions
+      shell: bash
+      run: sudo chown -R $(whoami):$(id -ng) ./.emscripten
