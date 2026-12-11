@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.6](https://github.com/phi-ag/argon2/compare/v0.6.5...v0.6.6) (2026-12-11)
+
+
+### Tests
+
+* **benchmark:** set minimum iterations to 8 to avoid ci timeouts ([5b37c39](https://github.com/phi-ag/argon2/commit/5b37c39458349363c8827b534cec4cadbe9bcd4d))
+
 ## [0.6.5](https://github.com/phi-ag/argon2/compare/v0.6.4...v0.6.5) (2026-12-11)
 
 
