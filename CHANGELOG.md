@@ -1,5 +1,49 @@
 # Changelog
 
+## [0.6.5](https://github.com/phi-ag/argon2/compare/v0.6.4...v0.6.5) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([f5c6ea1](https://github.com/phi-ag/argon2/commit/f5c6ea15637adef1f02a475c29ee655aa504ee10))
+* **deps:** lock file maintenance ([c6e6cbb](https://github.com/phi-ag/argon2/commit/c6e6cbb4c93c6d2e18070fc1f41cfdbada1f1921))
+* **deps:** update actions/setup-node digest to 8fccf15 ([c7ae626](https://github.com/phi-ag/argon2/commit/c7ae626b36cde59d8a6d6d25b1162f22735c14f8))
+* **deps:** update dependency @playwright/test to v1.65.2 ([cf3395d](https://github.com/phi-ag/argon2/commit/cf3395d98d9bde6a37cb615471d9d5c4aaacd92f))
+* **deps:** update dependency @types/node to v26.6.10 ([4998720](https://github.com/phi-ag/argon2/commit/49987201195a28d9bacaa17f433dff5d810185e9))
+* **deps:** update dependency @types/node to v26.6.11 ([a6f7283](https://github.com/phi-ag/argon2/commit/a6f728380f6b12f86002ad844a80710f68d10bae))
+* **deps:** update dependency @types/node to v26.6.7 ([f10800f](https://github.com/phi-ag/argon2/commit/f10800f744c4ec8a0a29ebc1494cfe4bddd6a0d5))
+* **deps:** update dependency corepack to v0.37.0 ([0413246](https://github.com/phi-ag/argon2/commit/0413246fbf7ae16c0edd0b11bb62e9095f55d504))
+* **deps:** update dependency eslint to v10.16.0 ([49073dc](https://github.com/phi-ag/argon2/commit/49073dc562e309401ae31aee41932bc68aa916ab))
+* **deps:** update dependency globals to v17.15.0 ([cc8c827](https://github.com/phi-ag/argon2/commit/cc8c8276cdb7ac1899585bd07308c9d8b320ed7e))
+* **deps:** update dependency oxfmt to v0.80.0 ([73b9ff0](https://github.com/phi-ag/argon2/commit/73b9ff096cc3679f8438cb59ba6edb42d4204a00))
+* **deps:** update dependency oxfmt to v0.81.0 ([15e7fed](https://github.com/phi-ag/argon2/commit/15e7fed3ce48874a6940baba0ddf87c812e60c56))
+* **deps:** update dependency oxfmt to v0.82.0 ([5198eef](https://github.com/phi-ag/argon2/commit/5198eef8a06e9f653194d8249586e899cf1d89ce))
+* **deps:** update dependency typescript-eslint to v8.74.0 ([b95a294](https://github.com/phi-ag/argon2/commit/b95a294681942b31b57e10151e5ac7df58056a4f))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([db8e95b](https://github.com/phi-ag/argon2/commit/db8e95b7410541b3a526d2b657525dac4d123e73))
+* **deps:** update dependency vite to v8.4.0 ([5bf80e4](https://github.com/phi-ag/argon2/commit/5bf80e4e1da0fb1f382d712bfbe5e294975ab5a5))
+* **deps:** update dependency vite to v8.4.1 ([34786aa](https://github.com/phi-ag/argon2/commit/34786aa6740195465c3d51e246597e6291d3e6ef))
+* **deps:** update dependency vite to v8.4.2 ([d32c77e](https://github.com/phi-ag/argon2/commit/d32c77e269d4b35a053e6fc901a7c4a92d6a711a))
+* **deps:** update emscripten/emsdk docker tag to v7.0.4 ([5690388](https://github.com/phi-ag/argon2/commit/5690388b9854f2c63a35137097c8671162112b70))
+* **deps:** update emscripten/emsdk docker tag to v7.0.5 ([36cbc30](https://github.com/phi-ag/argon2/commit/36cbc30519456a97bf27e374df652d4f615bea46))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([b8d733a](https://github.com/phi-ag/argon2/commit/b8d733a6c8f1c15d663f59be1392974f33d8defc))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([2bee0da](https://github.com/phi-ag/argon2/commit/2bee0da66bf718142e74b01252a747f8578ffff8))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.65.2 ([95f4872](https://github.com/phi-ag/argon2/commit/95f4872b705d70d3fae097cd1ef07bd93ad5376c))
+* **deps:** update node.js to v26.14.0 ([93c6ee3](https://github.com/phi-ag/argon2/commit/93c6ee3c028b425678ab842379a4eb74156e86f9))
+* **deps:** update node.js to v26.15.0 ([07fe728](https://github.com/phi-ag/argon2/commit/07fe7280bf85d1d7395661c0e4d1018fb86bf78b))
+* **deps:** update pnpm to v12.22.0 ([a8ccb61](https://github.com/phi-ag/argon2/commit/a8ccb61b6ee74f9e4ce15ba0dac69c4d194b8de1))
+* **deps:** update pnpm to v12.23.0 ([9fab7ac](https://github.com/phi-ag/argon2/commit/9fab7ace819d0d34a256017363be17af2db0f75f))
+* **deps:** update pnpm to v12.24.0 ([30b2d81](https://github.com/phi-ag/argon2/commit/30b2d81becdbc263c33e32adee9aa15bd0f81514))
+* **deps:** update pnpm to v12.25.1 ([77b393c](https://github.com/phi-ag/argon2/commit/77b393cdd894a2e77ae85dacd3efad198f88a8eb))
+* **deps:** update pnpm to v12.26.0 ([a9dffda](https://github.com/phi-ag/argon2/commit/a9dffda575562e253abd6945db36f120d2024312))
+* **deps:** update pnpm to v12.28.0 ([d86e36b](https://github.com/phi-ag/argon2/commit/d86e36b459e7d777f41c3ce7d30058d42bd4164f))
+* **deps:** update vitest monorepo to v5.1.2 ([844551f](https://github.com/phi-ag/argon2/commit/844551f553150d82dcb2c126d5f833839a0d772b))
+* **pnpm:** remove ignored optional dependencies ([cffe36b](https://github.com/phi-ag/argon2/commit/cffe36b243629a16210e0a8f230c05d0fc6c2990))
+
+
+### Continuous Integration
+
+* fix emscripten cache permissions ([152c353](https://github.com/phi-ag/argon2/commit/152c353a1192911fdd0f62919a6ca40a01de96c4))
+
 ## [0.6.4](https://github.com/phi-ag/argon2/compare/v0.6.3...v0.6.4) (2026-11-23)
 
 
