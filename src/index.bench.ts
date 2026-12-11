@@ -61,7 +61,10 @@ test.for([["defaults", defaults] as const, ["fast", fast] as const])(
           password,
           hash
         });
-      })
+      }),
+      {
+        iterations: 8
+      }
     );
 
     expect(result.get("@phi-ag/argon2")).toBeFasterThan(result.get("hash-wasm"));
@@ -102,7 +105,10 @@ test("hash and verify 'libsodium'", async ({ bench }) => {
 
       if (!libsodium.crypto_pwhash_str_verify(hash, password))
         throw Error("Verify libsodium hash failed");
-    })
+    }),
+    {
+      iterations: 8
+    }
   );
 
   expect(result.get("@phi-ag/argon2")).toBeFasterThan(result.get("libsodium.js"));
