@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.6.6](https://github.com/phi-ag/argon2/compare/v0.6.5...v0.6.6) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([6fff843](https://github.com/phi-ag/argon2/commit/6fff843c12915627ed1907ed72e0baac463dc814))
+* **deps:** update dependency @types/node to v26.6.12 ([341af6e](https://github.com/phi-ag/argon2/commit/341af6ee43b25a55095acbafe69ff549d4959901))
+* **deps:** update dependency eslint to v10.17.0 ([48cb928](https://github.com/phi-ag/argon2/commit/48cb92841d577b15288e5a411b0f3b7f58bddabc))
+* **deps:** update dependency oxfmt to v0.83.0 ([145414e](https://github.com/phi-ag/argon2/commit/145414e41132502b5c3d0be47cb6e0294925acee))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([fa981c5](https://github.com/phi-ag/argon2/commit/fa981c53e86725eee2c01dc011eab1b8d51e6be7))
+* **deps:** update dependency vite to v8.4.3 ([2e16349](https://github.com/phi-ag/argon2/commit/2e16349fedaa82f90c7b189262195f5b88f81a55))
+* **deps:** update dependency vite to v8.4.4 ([598bab3](https://github.com/phi-ag/argon2/commit/598bab3fe3cc741081f362f52e57febe38a701a1))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([719eda9](https://github.com/phi-ag/argon2/commit/719eda9808f1841af0ea7d121f79d958e827541d))
+* **deps:** update googleapis/release-please-action digest to 551209b ([557b00c](https://github.com/phi-ag/argon2/commit/557b00cbd0d105e55af6ed145a6ecf0a174df9ff))
+* **deps:** update node.js to v26.15.1 ([e48a736](https://github.com/phi-ag/argon2/commit/e48a7369d1040bbdcc53a5fd8d2b2f2bfa1b7959))
+* **deps:** update playwright to v1.66.0 ([bd3f852](https://github.com/phi-ag/argon2/commit/bd3f8525ae3c04fe91f774b7bdd9090802dd37b8))
+* **deps:** update pnpm to v12.29.0 ([e4c6405](https://github.com/phi-ag/argon2/commit/e4c64058d17fccd52c9ef3b2afedd021a8d458bf))
+
+
+### Tests
+
+* **benchmark:** set minimum iterations to 8 to avoid ci timeouts ([5b37c39](https://github.com/phi-ag/argon2/commit/5b37c39458349363c8827b534cec4cadbe9bcd4d))
+
 ## [0.6.5](https://github.com/phi-ag/argon2/compare/v0.6.4...v0.6.5) (2026-12-11)
 
 
