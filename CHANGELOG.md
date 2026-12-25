@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.6.6](https://github.com/phi-ag/argon2/compare/v0.6.5...v0.6.6) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([152adf3](https://github.com/phi-ag/argon2/commit/152adf3bfc9b8334bd416fd25a3d82dd00faff80))
+* **deps:** lock file maintenance ([6fff843](https://github.com/phi-ag/argon2/commit/6fff843c12915627ed1907ed72e0baac463dc814))
+* **deps:** update codecov/codecov-action digest to 84b9289 ([beb67c1](https://github.com/phi-ag/argon2/commit/beb67c1f75e3c203ce67051ea8a621d068cc141d))
+* **deps:** update dependency @types/node to v26.6.12 ([341af6e](https://github.com/phi-ag/argon2/commit/341af6ee43b25a55095acbafe69ff549d4959901))
+* **deps:** update dependency eslint to v10.17.0 ([48cb928](https://github.com/phi-ag/argon2/commit/48cb92841d577b15288e5a411b0f3b7f58bddabc))
+* **deps:** update dependency globals to v17.15.1 ([bfc4104](https://github.com/phi-ag/argon2/commit/bfc41040a0255a8d60711a41c782f96c2df072c4))
+* **deps:** update dependency oxfmt to v0.83.0 ([145414e](https://github.com/phi-ag/argon2/commit/145414e41132502b5c3d0be47cb6e0294925acee))
+* **deps:** update dependency oxfmt to v0.84.0 ([82ad012](https://github.com/phi-ag/argon2/commit/82ad01261890b933471b8726371dd42063bcc012))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([fa981c5](https://github.com/phi-ag/argon2/commit/fa981c53e86725eee2c01dc011eab1b8d51e6be7))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([00bb921](https://github.com/phi-ag/argon2/commit/00bb92184c9b69e4c163be5a41e194bcce2eee3a))
+* **deps:** update dependency vite to v8.4.3 ([2e16349](https://github.com/phi-ag/argon2/commit/2e16349fedaa82f90c7b189262195f5b88f81a55))
+* **deps:** update dependency vite to v8.4.4 ([598bab3](https://github.com/phi-ag/argon2/commit/598bab3fe3cc741081f362f52e57febe38a701a1))
+* **deps:** update dependency vite to v8.4.5 ([5dff71a](https://github.com/phi-ag/argon2/commit/5dff71adaf480e5db9fc84bb4f2b8356f989761b))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([719eda9](https://github.com/phi-ag/argon2/commit/719eda9808f1841af0ea7d121f79d958e827541d))
+* **deps:** update googleapis/release-please-action digest to 551209b ([557b00c](https://github.com/phi-ag/argon2/commit/557b00cbd0d105e55af6ed145a6ecf0a174df9ff))
+* **deps:** update node.js to v26.15.1 ([e48a736](https://github.com/phi-ag/argon2/commit/e48a7369d1040bbdcc53a5fd8d2b2f2bfa1b7959))
+* **deps:** update phi-ag/run-playwright digest to 0fed0cd ([4f1494a](https://github.com/phi-ag/argon2/commit/4f1494adf8a64f803e0dd611306f1bfd99ec6be7))
+* **deps:** update playwright to v1.66.0 ([bd3f852](https://github.com/phi-ag/argon2/commit/bd3f8525ae3c04fe91f774b7bdd9090802dd37b8))
+* **deps:** update playwright to v1.66.1 ([209471b](https://github.com/phi-ag/argon2/commit/209471b851b9411a6eb09565ce1b2aa07e967597))
+* **deps:** update pnpm to v12.29.0 ([e4c6405](https://github.com/phi-ag/argon2/commit/e4c64058d17fccd52c9ef3b2afedd021a8d458bf))
+* **deps:** update pnpm to v12.30.0 ([512884a](https://github.com/phi-ag/argon2/commit/512884a53463e278b66b74234535c34c1eb302ba))
+* **deps:** update pnpm to v12.30.1 ([63a546b](https://github.com/phi-ag/argon2/commit/63a546b07597a85e034dcd329db2d272a4fc4e12))
+
+
+### Tests
+
+* **benchmark:** set minimum iterations to 8 to avoid ci timeouts ([5b37c39](https://github.com/phi-ag/argon2/commit/5b37c39458349363c8827b534cec4cadbe9bcd4d))
+
 ## [0.6.5](https://github.com/phi-ag/argon2/compare/v0.6.4...v0.6.5) (2026-12-11)
 
 
