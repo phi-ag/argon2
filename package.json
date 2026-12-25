@@ -55,7 +55,7 @@
     "eslint": "10.17.0",
     "globals": "17.15.1",
     "hash-wasm": "4.13.0",
-    "libsodium-wrappers-sumo": "0.8.4",
+    "libsodium-wrappers-sumo": "0.9.0",
     "oxfmt": "0.84.0",
     "spdx-expression-parse": "5.0.0",
     "typescript": "6.0.3",
